@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 기본 스타일 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 580px;
+  min-height: 500px;
+  max-height: 650px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  background-color: #f8fafc;
+  overflow-y: auto;
+}
+
+/* 새 탭에서 열릴 때 (넓은 화면) */
+@media (min-width: 700px) {
+  body {
+    max-height: none;
+    min-height: 100vh;
+    background-color: #e2e8f0;
+  }
+}
+
+/* 앱 컨테이너 */
+.app-container {
+  min-height: 100%;
+  background-color: #f8fafc;
+  position: relative;
+}
+
+/* 새 탭에서 열릴 때 컨테이너 스타일 */
+@media (min-width: 700px) {
+  .app-container {
+    max-width: 800px;
+    margin: 0 auto;
+    min-height: 100vh;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* 스크롤바 스타일 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
